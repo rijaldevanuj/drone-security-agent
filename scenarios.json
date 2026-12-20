@@ -1,0 +1,140 @@
+{
+  "Repeat Vehicle & Daytime Patrol": [
+    {
+      "frame_id": 1,
+      "timestamp": "08:15",
+      "zone": "Main Gate",
+      "lat": 26.1445,
+      "lon": 91.7362,
+      "altitude_m": 18,
+      "battery_pct": 96,
+      "description": "Blue Ford F150 pickup truck entering Main Gate slowly; driver stops briefly at keypad.",
+      "objects": ["vehicle", "blue ford f150", "truck"]
+    },
+    {
+      "frame_id": 2,
+      "timestamp": "08:18",
+      "zone": "Garage",
+      "lat": 26.1449,
+      "lon": 91.7365,
+      "altitude_m": 15,
+      "battery_pct": 94,
+      "description": "Blue Ford F150 parked near Garage bay 2; driver steps out carrying a toolbox.",
+      "objects": ["vehicle", "blue ford f150", "truck", "person"]
+    },
+    {
+      "frame_id": 3,
+      "timestamp": "10:05",
+      "zone": "Service Road",
+      "lat": 26.1451,
+      "lon": 91.7370,
+      "altitude_m": 22,
+      "battery_pct": 88,
+      "description": "White delivery van drops a package at the loading dock and exits within two minutes.",
+      "objects": ["vehicle", "delivery van", "person"]
+    },
+    {
+      "frame_id": 4,
+      "timestamp": "12:00",
+      "zone": "Garage",
+      "lat": 26.1449,
+      "lon": 91.7365,
+      "altitude_m": 16,
+      "battery_pct": 82,
+      "description": "Blue Ford F150 spotted returning to the Garage area for a second visit today.",
+      "objects": ["vehicle", "blue ford f150", "truck"]
+    },
+    {
+      "frame_id": 5,
+      "timestamp": "12:04",
+      "zone": "East Fence",
+      "lat": 26.1455,
+      "lon": 91.7374,
+      "altitude_m": 20,
+      "battery_pct": 80,
+      "description": "Perimeter clear along East Fence; no unusual movement detected.",
+      "objects": []
+    }
+  ],
+  "Midnight Loitering Alert": [
+    {
+      "frame_id": 1,
+      "timestamp": "23:55",
+      "zone": "Main Gate",
+      "lat": 26.1445,
+      "lon": 91.7362,
+      "altitude_m": 14,
+      "battery_pct": 74,
+      "description": "Unidentified person wearing a dark hoodie standing outside Main Gate looking inside.",
+      "objects": ["person"]
+    },
+    {
+      "frame_id": 2,
+      "timestamp": "00:01",
+      "zone": "Main Gate",
+      "lat": 26.1445,
+      "lon": 91.7362,
+      "altitude_m": 12,
+      "battery_pct": 71,
+      "description": "Same person pacing back and forth near the Main Gate lock mechanism.",
+      "objects": ["person"]
+    },
+    {
+      "frame_id": 3,
+      "timestamp": "00:06",
+      "zone": "Main Gate",
+      "lat": 26.1445,
+      "lon": 91.7363,
+      "altitude_m": 12,
+      "battery_pct": 68,
+      "description": "Person remains near Main Gate peering at the intercom camera; loitering behavior continuing.",
+      "objects": ["person"]
+    },
+    {
+      "frame_id": 4,
+      "timestamp": "00:10",
+      "zone": "Side Alley",
+      "lat": 26.1448,
+      "lon": 91.7368,
+      "altitude_m": 15,
+      "battery_pct": 65,
+      "description": "Person moves toward the unlit Side Alley behind the Garage.",
+      "objects": ["person"]
+    }
+  ],
+  "Emergency Fence Breach & Low Battery": [
+    {
+      "frame_id": 1,
+      "timestamp": "02:14",
+      "zone": "North Perimeter",
+      "lat": 26.1460,
+      "lon": 91.7361,
+      "altitude_m": 18,
+      "battery_pct": 28,
+      "description": "Two people climbing over the North Perimeter chain-link fence near storage shed.",
+      "objects": ["person"]
+    },
+    {
+      "frame_id": 2,
+      "timestamp": "02:16",
+      "zone": "Storage Shed",
+      "lat": 26.1458,
+      "lon": 91.7364,
+      "altitude_m": 10,
+      "battery_pct": 21,
+      "description": "Individuals attempting to pry open the Storage Shed door; motion sensor likely triggered.",
+      "objects": ["person", "tool"]
+    },
+    {
+      "frame_id": 3,
+      "timestamp": "02:19",
+      "zone": "Storage Shed",
+      "lat": 26.1458,
+      "lon": 91.7364,
+      "altitude_m": 10,
+      "battery_pct": 16,
+      "description": "Dark sedan idling just outside the North Perimeter gate with headlights off.",
+      "objects": ["vehicle", "sedan", "person"]
+    }
+  ]
+}
